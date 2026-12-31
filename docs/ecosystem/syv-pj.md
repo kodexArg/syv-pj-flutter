@@ -130,7 +130,7 @@ Las **20 facciones**: `arpistas`, `canales_ocultos`, `fuerzas_armadas`,
 El historial es de **solo añadir**. Cada hito:
 
 ```yaml
-fecha: "2024-05-01"          # ISO-8601
+fecha: "2168-05-01"          # ISO-8601
 tipo: "combate"              # catálogo sugerido y abierto
 actores: ["K9F2H3M4"]        # patentes de personajes
 descripcion: "Defiende la Zanja…"   # obligatorio
